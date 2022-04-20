@@ -22,10 +22,10 @@ bash tcp_nanqinlang-fool-1.3.0.sh
 wget https://github.com/tcp-nanqinlang/general/releases/download/3.4.2.1/tcp_nanqinlang-pro-3.4.2.1.sh
 bash tcp_nanqinlang-pro-3.4.2.1.sh
 
-这个是 CentOS 平台的版本，仍未确定为正式版，请勿在重要环境使用。
 
 # CentOS 6/7
 # only 64 bit
+这个是 CentOS 平台的版本，仍未确定为正式版，请勿在重要环境使用。
 wget https://raw.githubusercontent.com/tcp-nanqinlang/general/master/General/CentOS/bash/tcp_nanqinlang-1.3.2.sh
 bash tcp_nanqinlang-1.3.2.sh
 
