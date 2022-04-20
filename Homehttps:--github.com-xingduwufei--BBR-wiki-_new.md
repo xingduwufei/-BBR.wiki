@@ -10,15 +10,17 @@ BBR 是出自谷歌员工之手的应用于 Linux 内核中的拥塞控制技术
 本项目 Github 地址：https://github.com/tcp-nanqinlang/general
 开始使用
 
-这个是 新手简装 版本，只需 运行脚本第一项+重启+运行脚本第二项。一般用户只需使用此版本，并建议使用该版本。此版本不需要编译的过程，直接安装 v4.10.2 内核。
+
 # Debian 7+
 # fool
+这个是 新手简装 版本，只需 运行脚本第一项+重启+运行脚本第二项。一般用户只需使用此版本，并建议使用该版本。此版本不需要编译的过程，直接安装 v4.10.2 内核。
 wget https://github.com/tcp-nanqinlang/general/releases/download/3.4.2.1/tcp_nanqinlang-fool-1.3.0.sh
 bash tcp_nanqinlang-fool-1.3.0.sh
 
-这个是 进阶 版本。提供自定义内核版本功能，只建议有用户自己指定安装的内核的版本需求的用户使用，例如你想安装 v4.12.10 版本的内核，就需要使用这个版本。目前此版本脚本提供 linux kernel v4.9.3 ~ v4.14.32 支持。
+
 # Debian 7+
 # pro
+这个是 进阶 版本。提供自定义内核版本功能，只建议有用户自己指定安装的内核的版本需求的用户使用，例如你想安装 v4.12.10 版本的内核，就需要使用这个版本。目前此版本脚本提供 linux kernel v4.9.3 ~ v4.14.32 支持。
 wget https://github.com/tcp-nanqinlang/general/releases/download/3.4.2.1/tcp_nanqinlang-pro-3.4.2.1.sh
 bash tcp_nanqinlang-pro-3.4.2.1.sh
 
